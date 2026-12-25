@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Clock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header" class="header">
+        <h1 id="title" class="title">Pomodoro Clock</h1>
+        <p id="date" class="date"></p>
+    </header>
+    <main id="main" class="main">
+        <section>
+            <div class="timer-names">
+                <p>TIMER</p>
+                <p>PAUZA</p>
+            </div>
+        </section>
+        <section>
+            <div id="clock-container" class="clock-container">
+                <p id="clock" class="clock"></p>
+                <p id="five-min" class="clock"></p>
+            </div>
+        </section>
+        <div id="btns" class="btns">
+            <button id="start">START</button>
+            <button id="pause">PAUSE</button>
+            <button id="stop">STOP</button>
+            <button id="five-min-btn">5 min przerwy</button>
+        </div>
+    </main>
+    <footer id="footer" class="footer">
+        <p>&copy; Bartosz Berger 2026</p>
+    </footer>
+
+
+    <script src="app.js"></script>
+</body>
+</html>

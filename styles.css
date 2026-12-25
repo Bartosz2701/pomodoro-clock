@@ -1,0 +1,148 @@
+:root {
+    --bg-main: #16181d;       
+    --bg-card: #21242c;       
+    --border-color: #2f3441;  
+    --text-main: #e6e8ec;     
+    --text-muted: #8b92a5;    
+    --accent-work: #ff6b6b;   
+    --accent-break: #4ecdc4;  
+}
+
+/* 1. Reset i fundamenty */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* 2. Nagłówek */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.title {
+    font-size: 24px;
+    color: var(--accent-work);
+    letter-spacing: 1px;
+}
+
+.date {
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+/* 3. Główna część (Układ pudełek) */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.timer-names,
+.clock-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.timer-names p {
+    width: 240px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+}
+
+.clock {
+    width: 240px;
+    text-align: center;
+    font-size: 64px;
+    font-weight: bold;
+    background-color: var(--bg-card);
+    padding: 35px 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    font-variant-numeric: tabular-nums;
+}
+
+#clock {
+    color: var(--accent-work);
+}
+
+#five-min {
+    color: var(--accent-break);
+}
+
+/* 4. Przyciski */
+.btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btns button {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+.btns button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+.btns button:active {
+    transform: translateY(0);
+}
+
+#start {
+    background-color: var(--accent-work);
+    color: var(--bg-main);
+    border: none;
+}
+
+#five-min-btn {
+    background-color: var(--accent-break);
+    color: var(--bg-main);
+    border: none;
+}
+
+/* 5. Stopka */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: var(--bg-card);
+    color: var(--text-muted);
+    font-size: 14px;
+    border-top: 1px solid var(--border-color);
+}
